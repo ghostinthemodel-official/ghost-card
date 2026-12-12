@@ -1,0 +1,23 @@
+{
+  "source": "Source : USENIX Security 2025 · 16 modèles testés",
+  "cards": [
+    {
+      "name": "open-source",
+      "label": "PRÈS DE",
+      "number": "22 %",
+      "text": "des paquets proposés\npar les modèles open source\nn'existaient pas"
+    },
+    {
+      "name": "commercial",
+      "label": "ENVIRON",
+      "number": "5 %",
+      "text": "de paquets inventés\npar les modèles commerciaux"
+    },
+    {
+      "name": "repeat",
+      "label": "SUR 10 ESSAIS IDENTIQUES",
+      "number": "43 %",
+      "text": "des noms inventés revenaient\nà chaque fois"
+    }
+  ]
+}
